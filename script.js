@@ -4,11 +4,14 @@ let indice = 0;
 const imagen = document.querySelector("#visor");
 const boton = document.querySelector("#siguiente");
 const nombre = document.querySelector("#nombre");
+const miniaturas = document.querySelectorAll("#catalogo img");
 
 function mostrarFoto() {
   imagen.src = fotos[indice];
   imagen.alt = nombres[indice];
   nombre.textContent = nombres[indice];
+  miniaturas.forEach((m) => m.classList.remove("activa"));
+  miniaturas[indice].classList.add("activa");
 }
 
 boton.addEventListener("click", () => {

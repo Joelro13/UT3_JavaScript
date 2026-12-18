@@ -5,8 +5,13 @@ const imagen = document.querySelector("#visor");
 const boton = document.querySelector("#siguiente");
 const nombre = document.querySelector("#nombre");
 
+function mostrarFoto() {
+  imagen.src = fotos[indice];
+  imagen.alt = nombres[indice];
+  nombre.textContent = nombres[indice];
+}
+
 boton.addEventListener("click", () => {
   indice = (indice + 1) % fotos.length;
-  imagen.src = fotos[indice];
-  nombre.textContent = nombres[indice];
+  mostrarFoto();
 });

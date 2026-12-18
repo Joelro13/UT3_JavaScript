@@ -78,3 +78,38 @@ figcaption {
 #catalogo img.activa {
   border-color: #0a6656;
 }
+
+.consultar {
+  display: inline-block;
+  background: #0a6656;
+  color: white;
+  padding: 14px 40px;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.consultar:hover {
+  background: #085346;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 20px;
+  }
+  h1 {
+    font-size: 36px;
+  }
+  h2 {
+    font-size: 32px;
+  }
+  .visor {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  #catalogo {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
